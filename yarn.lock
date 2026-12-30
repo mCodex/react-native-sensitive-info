@@ -10442,9 +10442,9 @@ __metadata:
   linkType: hard
 
 "shell-quote@npm:^1.6.1, shell-quote@npm:^1.8.4":
-  version: 1.9.0
-  resolution: "shell-quote@npm:1.9.0"
-  checksum: 10/c3bc91e74a469c4f96b6fd13b0c777fff16bcbda202692a4e5402d3d6b78fc6e02fe92fdf8dc0bddf992a9c6758e43207bfc5bdbefbf8a58190b1c885cbcc171
+  version: 1.12.1
+  resolution: "shell-quote@npm:1.12.1"
+  checksum: 10/dfa2f107916917277098eea3b8d3926c477ebe030a2982e0315b9e035004d971fb9022e0e5c267aa489a194e54482d31203c1a359a32eaf1eab52a66b0dfe9d6
   languageName: node
   linkType: hard
 
